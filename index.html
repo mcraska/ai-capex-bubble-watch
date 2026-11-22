@@ -91,7 +91,7 @@
 <body>
 <div class="app">
   <div class="brand"><span class="brand-dot"></span><h1>AI Capex Bubble Watch</h1></div>
-  <p class="sub">Leading indicators of AI data-center capex stress · Composite score · As of <span id="asOf">—</span> · Inform only</p>
+  <p class="sub">Leading indicators of AI data-center capex stress · Stress band · As of <span id="asOf">—</span> · Inform only</p>
 
   <section class="takeaway" id="takeaway">
     <div class="label">Key takeaway</div>
@@ -106,7 +106,7 @@
     <div class="panel">
       <div class="p-title">
         <h3>Composite history</h3>
-        <span class="meta">Oct 18 → Oct 22 · RED ≥ 50</span>
+        <span class="meta">History · RED ≥ 50</span>
       </div>
       <div class="chart-wrap"><canvas id="sparkChart"></canvas></div>
     </div>
@@ -143,6 +143,7 @@
             <th>w</th>
             <th>Pts</th>
             <th>Reading</th>
+            <th>As of</th>
           </tr>
         </thead>
         <tbody id="indBody"></tbody>
@@ -150,6 +151,11 @@
     </div>
   </div>
 
+  <div class="panel" style="margin-bottom:16px">
+    <div class="p-title"><h3>What RED means for the book</h3><span class="meta" id="redMeansSrc"></span></div>
+    <p class="meth" id="redMeansHead" style="margin:0 0 6px"></p>
+    <ul class="list" id="redMeansList"></ul>
+  </div>
   <div class="grid">
     <div class="panel">
       <div class="p-title">
@@ -199,9 +205,9 @@ function renderKPIs(d){
   const el = document.getElementById("kpis");
   el.innerHTML = `
     <div class="kpi">
-      <div class="k-title">Composite</div>
-      <div class="k-val">${d.composite.toFixed(1)}</div>
-      <div class="k-sub"><span class="badge ${band}">${band}</span> · RED ≥ 50</div>
+      <div class="k-title">Bubble stress band</div>
+      <div class="k-val">${d.band_label ? d.band_label.replace("-","–") : d.composite.toFixed(1)}</div>
+      <div class="k-sub"><span class="badge ${band}">${d.band_zone_label || band}</span> · ${d.stale_count != null ? d.stale_count + " rows stale" : ""}</div>
     </div>
     <div class="kpi">
       <div class="k-title">Points / weight</div>
@@ -219,8 +225,8 @@ function renderKPIs(d){
       <div class="k-sub">→ ~${flip.if_red} RED</div>
     </div>
     <div class="kpi">
-      <div class="k-title">DoD Δ</div>
-      <div class="k-val">${(d.dod && d.dod.delta === 0) ? "0.0" : ((d.dod && d.dod.delta) || "—")}</div>
+      <div class="k-title">Shifts</div>
+      <div class="k-val">${(d.shifts && d.shifts.length) ? d.shifts.length : "none"}</div>
       <div class="k-sub">${(d.dod && d.dod.color_changes && d.dod.color_changes.length) ? d.dod.color_changes.join(", ") : "No color changes"}</div>
     </div>`;
 }
@@ -245,13 +251,14 @@ function renderTable(indicators, filter){
   const rows = indicators.filter(r => filter === "ALL" || r.bucket === filter);
   body.innerHTML = rows.map(r => {
     const pts = PTS[r.color] * r.weight;
-    return `<tr>
+    return `<tr style="${r.stale ? "opacity:.45" : ""}" title="${r.stale ? "STALE: as-of more than 7 days before the score date" : ""}">
       <td class="id-cell">${r.id}</td>
       <td>${r.name}</td>
       <td><span class="color-pill ${r.color}">${r.color}</span></td>
       <td>${r.weight}</td>
       <td>${pts}</td>
       <td class="muted">${r.reading || ""}</td>
+      <td class="muted" style="white-space:nowrap">${r.as_of || ""}${r.stale ? " · STALE" : ""}</td>
     </tr>`;
   }).join("");
 }
@@ -342,7 +349,13 @@ async function main(){
     <div style="margin-top:6px"><strong>Composite:</strong> <code>${m.composite || ""}</code></div>
     <div style="margin-top:6px"><strong>Bands:</strong> ${m.bands || ""}</div>
     <div style="margin-top:6px">${m.note || ""}</div>
-    <div style="margin-top:8px" class="muted">Today: ${latest.points} ÷ ${latest.weight} = <strong>${latest.composite}</strong> ${latest.band || bandOf(latest.composite)}.</div>`;
+    <div style="margin-top:6px"><strong>Band:</strong> ${m.band || ""}</div>
+    <div style="margin-top:6px">${m.frozen || ""}</div>
+    <div style="margin-top:8px" class="muted">Today: band <strong>${(latest.band_label||"").replace("-","–")}</strong>, ${latest.stale_count} rows stale (greyed). The single composite is kept in the history chart only.</div>`;
+  const rm = latest.red_means || {};
+  document.getElementById("redMeansSrc").textContent = rm.source || "";
+  document.getElementById("redMeansHead").textContent = rm.headline || "";
+  document.getElementById("redMeansList").innerHTML = (rm.items || []).map(x => `<li>${x}</li>`).join("");
 
   let filter = "ALL";
   const indicators = latest.indicators || [];
