@@ -37,27 +37,27 @@
  "buckets": {
   "A": {
    "title": "Capex intent & spend",
-   "read": "A2 (Big-4 capex/OCF ~115%) stays the red row. NVDA supply commitments $390B vs $279B (8-K Nov 17, Confirmed); T-04 not tripped. 10-Q due ~Dec 4.",
+   "read": "A2 (Big-4 capex/OCF ~115%) stays the red row. NVDA supply commitments $390B vs $279B (8-K Nov 17, Confirmed); 10-Q due by Dec 4. Goldman puts memory at ~44% of 2027 hyperscaler capex (Reported).",
    "score": 28.6
   },
   "B": {
    "title": "Financing & credit",
-   "read": "RED driver. CRWV 2032s 79.43 (~15.15% desk YTM, Nov 16); ORCL 5y CDS ~305bp (Nov 17, single-source). Apollo/GS ~$44B GPU notes priced, upsized (Confirmed) vs Musk's 2027 'cash shortage' and thinner bond books (Reported). B3 and B6 stale.",
+   "read": "RED driver. CRWV 2032s 76.00 (~16.27% desk YTM, Nov 20 TRACE, Reported); ORCL 5y CDS ~356bp record (Nov 25, Reported). New: IREN converts quoted 40–60c and SE Asia DC loan reviews slowed (Reported). B3 and B6 stale.",
    "score": 85.3
   },
   "C": {
    "title": "Demand & unit economics",
-   "read": "Compute prices hold: Ornn 20-session H100 $3.18 / B200 $9.58 on Nov 20 data (Reported), dailies softer. Demand/cost-caused cancellations: 0 (Frontier). C2 and C4 stale.",
+   "read": "Compute prices hold but drift: Ornn 20-session H100 $3.09 / B200 $9.50 on Nov 28 data (Reported), above the T-14 early leg ($2.74 / $8.24). Musk: big-block rents rising, small blocks cheaper (Confirmed, Nov 28).",
    "score": 18.2
   },
   "D": {
    "title": "Physical constraints",
-   "read": "Grid/permit constraints stay red. New: PJM fast-energization filing at FERC (ER27-531) and ERCOT Batch Zero report due Dec 10 (Confirmed); proposals only. No demand-cited cancellation.",
+   "read": "Grid/permit constraints stay red. Texas TCEQ resumed DC permit review Nov 17 (Reported); ERCOT Batch Zero report due ~Dec 10. No demand-cited cancellation.",
    "score": 57.1
   },
   "E": {
    "title": "Macro & markets",
-   "read": "E4 red (SOX −23.0% vs 200-day, Nov 20). 42 Macro Nov 21 ATH PDF: INFLATION, risk-off 73% (Confirmed); E5 red only on a DEFLATION Matrix. 10y TIPS 2.77% (Nov 20), under the 3.00% E1 line. E2/E3 stale.",
+   "read": "E4 red (SOX 9,186.71, −16.0% vs 200-day, Nov 27). 42 Macro Nov 28 ATH PDF: INFLATION, risk-off 72%, DEFLATION share 32% (Confirmed); E5 red only on a DEFLATION Matrix. 10y TIPS 2.79% (Nov 27), under the 3.00% E1 line.",
    "score": 58.3
   }
  },
@@ -368,37 +368,37 @@
    "stale": false
   }
  ],
- "as_of": "2026-11-22 (weekly refresh; score file 2026-11-19, reconfirmed by Macro EOD 2026-11-20)",
+ "as_of": "2026-11-29 (weekly refresh; score file 2026-11-19, no color change logged through 2026-11-29; re-score pending)",
  "dod": {
   "delta": 0.0,
   "color_changes": [],
-  "note": "Week over week (vs the last published page, Nov 14): no color changes. Band 39–61 (central 52), 9 rows stale (greyed). On the 7-day rule, up to eight more rows pass the stale line by Nov 22 until owner desks log re-checks; Macro's next weekday EOD rescores."
+  "note": "Week over week (vs the last published page, Nov 22): no color changes. Band 39–61 (central 52), 9 rows stale on the Nov 19 score file. That file has not been re-scored in 10 days, so more rows are past the 7-day line than shown; the next desk re-score will widen or refresh them."
  },
- "key_takeaway": "No color moved this week; financing is where it's cracking, compute demand is intact. Musk warned the 2027 compute \"cash shortage is also going to be nuts\" (his post, an opinion), and TIP's hosts say hyperscaler bond order books fell from nearly 5x to under 2x (Reported); against that, Apollo and Goldman priced ~$44B of GPU notes, upsized and oversubscribed (Confirmed). NVIDIA's supply commitments rose to $390B from $279B (8-K, Confirmed) and GPU rents sit ~1% under their 90-day highs (Ornn 20-session, Reported). Governance, not demand, is the live NVIDIA risk: California's AG served a subpoena (Confirmed). Next: Korea Nov 1–20 exports Mon Nov 23; NVDA 10-Q by ~Dec 4.",
+ "key_takeaway": "No color moved this week; financing is still where it's cracking, and the split widened: neocloud stocks bounced 10–15% (IREN, CRWV, NBIS, Nov 20→27, Yahoo) while IREN's bonds were quoted at 40–60 cents and lenders slowed Southeast Asian data-center loan reviews (Reported). Demand rows hold: Korea's Nov 1–20 chip exports +294.4% (Confirmed) and Ornn 20-session rents H100 $3.09 / B200 $9.50, drifting but above the early-warning leg (Reported). 42 Macro's Nov 28 weekly keeps INFLATION with risk-off 72%, but its DEFLATION share rose to 32% (Confirmed). Next: Korea full-month exports Tue Dec 1; NVDA 10-Q by Dec 4; FOMC Dec 9.",
  "next_prints": [
   {
-   "when": "Mon Nov 23",
-   "what": "Korea Nov 1–20 exports (A6)"
+   "when": "Tue Dec 1",
+   "what": "Korea Nov full-month exports (A6); ISM manufacturing (E)"
   },
   {
-   "when": "Mon–Wed Nov 23–25",
-   "what": "2y/5y/7y Treasury auctions (E1)"
+   "when": "Tue Dec 1 / Thu Dec 3",
+   "what": "NVDA House and Senate hearings (B4/B5 governance, Reported)"
   },
   {
-   "when": "Wed Nov 25",
-   "what": "Q3 GDP 2nd est. + Oct PCE (E1)"
+   "when": "Fri Dec 4",
+   "what": "NVDA 10-Q (A5/B5 guarantees, T-04); Nov NFP (E1)"
   },
   {
-   "when": "~Fri–Sat Nov 27–28",
+   "when": "~Fri–Sat Dec 4–5",
    "what": "42 Macro ATH weekly (E5)"
   },
   {
-   "when": "by ~Dec 4",
-   "what": "NVDA 10-Q (A5/B5 guarantees, T-04)"
+   "when": "Wed Dec 9",
+   "what": "FOMC (E1/E3)"
   },
   {
-   "when": "Dec 9 / ~Dec 10",
-   "what": "FOMC; TSMC Nov revenue; ERCOT Batch Zero report"
+   "when": "~Dec 10",
+   "what": "TSMC Nov revenue (A4); ERCOT Batch Zero report (D)"
   }
  ],
  "asof_by_row": {
