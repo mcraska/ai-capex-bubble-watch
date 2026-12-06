@@ -1,67 +1,66 @@
 {
- "composite": 51.6,
+ "composite": 46.7,
  "weight": 61,
- "points": 31.5,
+ "points": 28.5,
  "counts": {
-  "G": 10,
+  "G": 11,
   "A": 11,
-  "R": 8
+  "R": 7
  },
  "bycat": {
   "A": 28.6,
-  "B": 85.3,
+  "B": 67.6,
   "C": 18.2,
   "D": 57.1,
   "E": 58.3
  },
- "unweighted_amber_red_share": 65.5,
- "if_B2_red": 51.6,
- "if_E4_red": 51.6,
- "if_E4_and_E5_red": 53.3,
- "if_E4_and_E6_red": 53.3,
- "composite_pre_A8_28row": 53.4,
+ "unweighted_amber_red_share": 62.1,
+ "if_B2_red": 46.7,
+ "if_E4_red": 46.7,
+ "if_E4_and_E5_red": 48.4,
+ "if_E4_and_E6_red": 48.4,
+ "composite_pre_A8_28row": 48.3,
  "pre_A8_weight": 59,
- "pre_A8_points": 31.5,
- "composite_prior_26row": 53.6,
+ "pre_A8_points": 28.5,
+ "composite_prior_26row": 48.2,
  "prior_weight": 56,
- "prior_points": 30.0,
+ "prior_points": 27.0,
  "rows": 29,
- "band": "RED",
- "if_B6_red": 51.6,
+ "band": "AMBER",
  "nearest_flip": {
-  "id": "E5/E6",
-  "if_red": 53.3,
-  "note": "Composite already RED. E5 red (Risk Matrix DEFLATION only) or E6 red → 53.3. Reverts to 49.2 AMBER only if the OpenAI first close is denied/corrected or shown ≥$15B; E4 recovering alone → 50.0, still RED."
+  "id": "B4",
+  "if_red": 51.6,
+  "note": "Composite AMBER (central 47). B4 (AI-infra IPO window) back to red would restore 51.6 RED; B4 to amber gives 49.2, still AMBER. E5 red alone (a DEFLATION Matrix) gives 48.4, still AMBER."
  },
  "indicator_count": 29,
  "buckets": {
   "A": {
    "title": "Capex intent & spend",
-   "read": "A2 (Big-4 capex/OCF ~115%) stays the red row. NVDA supply commitments $390B vs $279B (8-K Nov 17, Confirmed); 10-Q due by Dec 4. Goldman puts memory at ~44% of 2027 hyperscaler capex (Reported).",
+   "read": "A2 (Big-4 capex/OCF ~115%) stays the red row. Korea Nov chip exports a record $62.98B, +264.9% YoY (Confirmed). NVDA's 10-Q slipped to the 12b-25 window (NT 10-Q Dec 4, Confirmed); due ~Dec 9.",
    "score": 28.6
   },
   "B": {
    "title": "Financing & credit",
-   "read": "RED driver. CRWV 2032s 76.00 (~16.27% desk YTM, Nov 20 TRACE, Reported); ORCL 5y CDS ~356bp record (Nov 25, Reported). New: IREN converts quoted 40–60c and SE Asia DC loan reviews slowed (Reported). B3 and B6 stale.",
-   "score": 85.3
+   "read": "Driver. CRWV 2032s 76.00 (Nov 20 TRACE, Reported; stale); ORCL 5y CDS 358bp (Dec 1, Reported), 42bp under 400. B4 back to green (Anthropic priced $83 vs $70–78). B5/B6 stale; OpenAI's round still 'struggling to close' (~$11B first close, Reported).",
+   "score": 67.6
   },
   "C": {
    "title": "Demand & unit economics",
-   "read": "Compute prices hold but drift: Ornn 20-session H100 $3.09 / B200 $9.50 on Nov 28 data (Reported), above the T-14 early leg ($2.74 / $8.24). Musk: big-block rents rising, small blocks cheaper (Confirmed, Nov 28).",
+   "read": "Rents drift but hold: Ornn 20-session H100 $3.01 / B200 $9.22 (Dec 5, Reported), above the T-14 early leg ($2.74 / $8.24). SemiAnalysis saw B300/GB300 contracts ease ~10% MoM in November; CoreWeave's CFO says 3–5 yr deals are moving to $20–25M per MW (Reported).",
    "score": 18.2
   },
   "D": {
    "title": "Physical constraints",
-   "read": "Grid/permit constraints stay red. Texas TCEQ resumed DC permit review Nov 17 (Reported); ERCOT Batch Zero report due ~Dec 10. No demand-cited cancellation.",
+   "read": "Grid/permit constraints stay red (D1, D2a stale). ERCOT audit findings due ~Dec 10. No demand-cited cancellation (D2b green).",
    "score": 57.1
   },
   "E": {
    "title": "Macro & markets",
-   "read": "E4 red (SOX 9,186.71, −16.0% vs 200-day, Nov 27). 42 Macro Nov 28 ATH PDF: INFLATION, risk-off 72%, DEFLATION share 32% (Confirmed); E5 red only on a DEFLATION Matrix. 10y TIPS 2.79% (Nov 27), under the 3.00% E1 line.",
+   "read": "E4 red (SOX 9,362.48, −14.7% vs 200-day, Dec 4). 42 Macro Dec 4 ATH PDF: INFLATION, risk-off 68%, DEFLATION share 28% (Confirmed). HY OAS 3.48% (Dec 3). 10y TIPS 2.95% (Dec 3), 5bp under the 3.0% E1 line.",
    "score": 58.3
   }
  },
- "pattern": "Financing breaks first. The lab-funding and neocloud-credit legs have now pushed the composite into RED while GPU rents, contract prices and supplier commitments are still firm — a funding-before-orders sequence, not yet a physical-demand bust.",
+ "pattern": "Financing breaks first. The lab-funding and neocloud-credit legs keep the composite near the RED line (AMBER, not robust) while GPU rents, contract prices and supplier commitments are still firm. That is a funding-before-orders sequence, not yet a physical-demand bust.",
  "decisive": [
   "GPU rents breaking lower (T-14)",
   "Financing window shut for good — lab/neocloud IPO pulled or GPU-backed loan default (T-15)",
@@ -73,7 +72,7 @@
   "composite": "Σ(weight × points) ÷ Σ(weight) × 100",
   "bands": "GREEN < 25 · AMBER 25–49 · RED ≥ 50",
   "note": "Trend: a rise of ≥10 points in two weeks matters even inside a band. 2026-10-29: A8 Server OEM earnings (w2) added; total weight 59 → 61 (29 rows). Pre-A8 like-for-like composite shown as composite_pre_A8_28row.",
-  "band": "Band = the composite if every stale row moved one color step down (low) or up (high), fresh rows fixed. Stale = as-of more than 7 days before the score date where a newer print could exist; cadence-current rows are not greyed.",
+  "band": "Band = the composite if every stale row moved one color step down (low) or up (high), fresh rows fixed. Stale = as-of more than 7 days before the score date where a newer print could exist; cadence-current rows are not greyed. Zone is set by the central value only (GREEN <25, AMBER 25–49, RED ≥50); a band straddling 50 adds ', not robust'.",
   "frozen": "Method frozen 2026-11-14 → 2027-02-14: no row, weight or threshold changes."
  },
  "indicators": [
@@ -85,7 +84,7 @@
    "weight": 2,
    "color": "G",
    "as_of": "2026-11-14",
-   "stale": false
+   "stale": true
   },
   {
    "id": "A2",
@@ -105,7 +104,7 @@
    "weight": 2,
    "color": "A",
    "as_of": "2026-11-13",
-   "stale": false
+   "stale": true
   },
   {
    "id": "A4",
@@ -124,8 +123,8 @@
    "reading": "TSMC wind-down (WSJ, Rep., single-src) not a CoWoS/HBM cut; red-cand. → 11-17 10-Q",
    "weight": 2,
    "color": "G",
-   "as_of": "2026-11-14",
-   "stale": false
+   "as_of": "2026-11-18",
+   "stale": true
   },
   {
    "id": "A6",
@@ -155,46 +154,46 @@
    "weight": 2,
    "color": "G",
    "as_of": "2026-11-14",
-   "stale": false
+   "stale": true
   },
   {
    "id": "B1",
    "bucket": "B",
    "name": "Neocloud credit & equity",
-   "reading": "CRWV 2032s 79.43 Nov 16 (TRACE), desk YTM ≈15.15%; 2031s ≈15.51%",
+   "reading": "CRWV 2032s 76.00 Nov 20 carried (TRACE, Rep.), desk YTM ≈16.27%; no newer print; STALE",
    "weight": 3,
    "color": "R",
-   "as_of": "2026-11-16",
-   "stale": false
+   "as_of": "2026-11-20",
+   "stale": true
   },
   {
    "id": "B2",
    "bucket": "B",
    "name": "Hyperscaler IG credit",
-   "reading": "ORCL CDS 305.50bp Nov 17 (Rep.); no Nov 18/19 close; 5.5bp over 300",
+   "reading": "ORCL 5y 358.00bp Dec 1 (Investing.com, Rep.); no Dec 2/3 close; tape 361 Nov 30 ctx",
    "weight": 3,
    "color": "R",
-   "as_of": "2026-11-17",
+   "as_of": "2026-12-01",
    "stale": false
   },
   {
    "id": "B3",
    "bucket": "B",
    "name": "Private credit / GPU-backed / ABS",
-   "reading": "18 DC deals at double-digit yields; $5B >11% (Rep.); no default",
+   "reading": "No public GPU-loan default (re-chk 11-29); SE Asia DC loan reviews slowed (Rep.)",
    "weight": 3,
    "color": "A",
-   "as_of": "2026-10-29",
-   "stale": true
+   "as_of": "2026-11-28",
+   "stale": false
   },
   {
    "id": "B4",
    "bucket": "B",
    "name": "AI-infra IPO window",
-   "reading": "ANT S-1/A-2 $70–78, prices Nov 18; NVDA $10B slice in question post-Huang (Rep.)",
+   "reading": "30d pull/delay count 0; ANT priced $83 vs $70–78 on Nov 18 (Conf.) → R→G",
    "weight": 3,
-   "color": "R",
-   "as_of": "2026-11-13",
+   "color": "G",
+   "as_of": "2026-11-30",
    "stale": false
   },
   {
@@ -204,8 +203,8 @@
    "reading": "WSJ: NVDA funded buyers of prepaid TSMC wafers; OpenAI cap $250B→$125B; 0 deals (Rep.); red-cand.",
    "weight": 2,
    "color": "A",
-   "as_of": "2026-11-14",
-   "stale": false
+   "as_of": "2026-11-18",
+   "stale": true
   },
   {
    "id": "B6",
@@ -221,10 +220,10 @@
    "id": "C1",
    "bucket": "C",
    "name": "GPU rental prices",
-   "reading": "H100 20d $3.22; B200 20d $9.69 (Nov 13, Ornn, Rep.)",
+   "reading": "H100 20d $3.03; B200 20d $9.32 (Dec 3, Ornn, Rep.)",
    "weight": 3,
    "color": "G",
-   "as_of": "2026-11-13",
+   "as_of": "2026-12-03",
    "stale": false
   },
   {
@@ -261,10 +260,10 @@
    "id": "C5",
    "bucket": "C",
    "name": "Payback period",
-   "reading": "CRWV TTM ~3.1y (edge); SPCX-method ~2.6y (Conf.)",
+   "reading": "Re-chk 11-30 no newer primary (Book); CRWV TTM ~3.1y edge; SPCX ~2.6y",
    "weight": 3,
    "color": "G",
-   "as_of": "2026-11-16",
+   "as_of": "2026-11-30",
    "stale": false
   },
   {
@@ -301,60 +300,60 @@
    "id": "E1",
    "bucket": "E",
    "name": "10y / real yield / MOVE",
-   "reading": "10y 5.04 (Nov 19 CMT); TIPS 2.88; MOVE 96.04 (Rep.)",
+   "reading": "10y 5.08 (Dec 3 CMT, Conf.); TIPS 2.95 (Dec 3 CMT); MOVE 90.43 (Dec 4); 5bp under 3.0%",
    "weight": 2,
    "color": "A",
-   "as_of": "2026-11-19",
+   "as_of": "2026-12-03",
    "stale": false
   },
   {
    "id": "E2",
    "bucket": "E",
    "name": "HY / IG spreads",
-   "reading": "HY OAS 3.32% (Nov 4; +18bp vs Oct 28); IG 0.91 (FRED)",
+   "reading": "HY OAS 3.48% (Dec 3 FRED, Conf.); 52bp under 4.0; IG 0.93",
    "weight": 2,
    "color": "A",
-   "as_of": "2026-11-06",
-   "stale": true
+   "as_of": "2026-12-03",
+   "stale": false
   },
   {
    "id": "E3",
    "bucket": "E",
    "name": "USD & liquidity",
-   "reading": "Broad USD 121.67 (Oct 30); DXY 101.55 Nov 5; RRP $0.1B; NFCI −0.46",
+   "reading": "Broad USD 123.99 Nov 27 (+4.4% 3m); RRP $0.50B Dec 4; NFCI -0.41",
    "weight": 1,
    "color": "A",
-   "as_of": "2026-11-06",
-   "stale": true
+   "as_of": "2026-12-04",
+   "stale": false
   },
   {
    "id": "E4",
    "bucket": "E",
    "name": "Semis breadth & positioning",
-   "reading": "SOX 9,419.72 Nov 19 −13.7% vs 200d, −35.6% from high (Yahoo) → RED held",
+   "reading": "SOX 9,362.48 Dec 4 -14.7% vs 200d, -36.0% from high (Yahoo) -> RED held",
    "weight": 2,
    "color": "R",
-   "as_of": "2026-11-19",
+   "as_of": "2026-12-04",
    "stale": false
   },
   {
    "id": "E5",
    "bucket": "E",
    "name": "42 Macro regime",
-   "reading": "INFLATION (Nov 14 ATH PDF); risk-off 60% (from 67%); red=DEFLATION",
+   "reading": "INFLATION (Nov 28 ATH PDF); risk-off 72%; D share 32%; red=DEFLATION Matrix",
    "weight": 2,
    "color": "A",
-   "as_of": "2026-11-14",
+   "as_of": "2026-11-28",
    "stale": false
   },
   {
    "id": "E6",
    "bucket": "E",
    "name": "Midterm policy risk (Nov 3)",
-   "reading": "TCEQ pause Reported lifted Nov 17; ERCOT energization hold still 1 of 2; red-cand.",
+   "reading": "No new top-6 statewide pause (re-chk 11-30, headline); ERCOT hold 1 of 2; red-cand.",
    "weight": 2,
    "color": "A",
-   "as_of": "2026-11-19",
+   "as_of": "2026-11-30",
    "stale": false
   },
   {
@@ -368,37 +367,39 @@
    "stale": false
   }
  ],
- "as_of": "2026-11-29 (weekly refresh; score file 2026-11-19, no color change logged through 2026-11-29; re-score pending)",
+ "as_of": "2026-12-06 (weekly refresh; score file 2026-12-04, Macro EOD; no market close since Fri Dec 4)",
  "dod": {
-  "delta": 0.0,
-  "color_changes": [],
-  "note": "Week over week (vs the last published page, Nov 22): no color changes. Band 39–61 (central 52), 9 rows stale on the Nov 19 score file. That file has not been re-scored in 10 days, so more rows are past the 7-day line than shown; the next desk re-score will widen or refresh them."
+  "delta": -4.9,
+  "color_changes": [
+   "B4 R→G"
+  ],
+  "note": "Week over week (vs the last published page, Nov 29, which used the Nov 19 score file): one color change, B4 AI-infra IPO window R→G (30-day pull/delay count 0; Anthropic priced at $83 vs a $70–78 range, Confirmed). That moved the zone from RED to AMBER (central 52 → 47). Band 34–60 (central 47), 12 rows stale on the Dec 4 score file, all more than 14 days old as of Dec 6 (B1 newly so)."
  },
- "key_takeaway": "No color moved this week; financing is still where it's cracking, and the split widened: neocloud stocks bounced 10–15% (IREN, CRWV, NBIS, Nov 20→27, Yahoo) while IREN's bonds were quoted at 40–60 cents and lenders slowed Southeast Asian data-center loan reviews (Reported). Demand rows hold: Korea's Nov 1–20 chip exports +294.4% (Confirmed) and Ornn 20-session rents H100 $3.09 / B200 $9.50, drifting but above the early-warning leg (Reported). 42 Macro's Nov 28 weekly keeps INFLATION with risk-off 72%, but its DEFLATION share rose to 32% (Confirmed). Next: Korea full-month exports Tue Dec 1; NVDA 10-Q by Dec 4; FOMC Dec 9.",
+ "key_takeaway": "AMBER, not robust (band 34–60, central 47), and still carried by financing. The one color change since the last page is B4 (IPO window) back to green after Anthropic priced above range, which is why the zone left RED. Financing stress rose this week rather than fell: NVIDIA filed an NT 10-Q naming material weaknesses (Confirmed), the WSJ reported OpenAI's run-rate about 20% under its Q4 target (Reported), neocloud junk bonds are reported down sharply since August (Reported, unverified), and CoreWeave's CFO posted a Saturday letter to investors. Demand rows hold: Korea's November chip exports were a record +264.9% YoY (Confirmed) and Ornn 20-session rents H100 $3.01 / B200 $9.22 (Dec 5, Reported) are drifting down but above the early-warning leg. HY OAS 3.48% (Dec 3, FRED) is 52bp under the 4.0% red line. 12 rows are stale. Next: NVDA 10-Q and FOMC Wed Dec 9, TSMC Nov revenue Dec 9–10, CPI Thu Dec 10.",
  "next_prints": [
   {
-   "when": "Tue Dec 1",
-   "what": "Korea Nov full-month exports (A6); ISM manufacturing (E)"
-  },
-  {
-   "when": "Tue Dec 1 / Thu Dec 3",
-   "what": "NVDA House and Senate hearings (B4/B5 governance, Reported)"
-  },
-  {
-   "when": "Fri Dec 4",
-   "what": "NVDA 10-Q (A5/B5 guarantees, T-04); Nov NFP (E1)"
-  },
-  {
-   "when": "~Fri–Sat Dec 4–5",
-   "what": "42 Macro ATH weekly (E5)"
+   "when": "Mon Dec 7",
+   "what": "42 Macro Leadoff (E5)"
   },
   {
    "when": "Wed Dec 9",
-   "what": "FOMC (E1/E3)"
+   "what": "FOMC (E1/E3); NVDA 10-Q deadline (A5/B5, T-04)"
   },
   {
-   "when": "~Dec 10",
-   "what": "TSMC Nov revenue (A4); ERCOT Batch Zero report (D)"
+   "when": "Wed–Thu Dec 9–10",
+   "what": "TSMC Nov revenue (A4)"
+  },
+  {
+   "when": "Thu Dec 10",
+   "what": "CPI (E1); ERCOT audit findings (D1)"
+  },
+  {
+   "when": "~Dec 10–11",
+   "what": "Korea Dec 1–10 exports (A6)"
+  },
+  {
+   "when": "~Fri Dec 11",
+   "what": "Ornn Dec 11 rents (C1); Nasdaq-100 reconstitution (B1 context); 42 Macro ATH weekly (E5)"
   }
  ],
  "asof_by_row": {
@@ -406,56 +407,61 @@
   "A2": "2026-11-02",
   "A3": "2026-11-13",
   "A4": "2026-11-10",
-  "A5": "2026-11-14",
+  "A5": "2026-11-18",
   "A6": "2026-11-11",
   "A7": "2026-11-10",
   "A8": "2026-11-14",
-  "B1": "2026-11-16",
-  "B2": "2026-11-17",
-  "B3": "2026-10-29",
-  "B4": "2026-11-13",
-  "B5": "2026-11-14",
+  "B1": "2026-11-20",
+  "B2": "2026-12-01",
+  "B3": "2026-11-28",
+  "B4": "2026-11-30",
+  "B5": "2026-11-18",
   "B6": "2026-11-07",
-  "C1": "2026-11-13",
+  "C1": "2026-12-03",
   "C2": "2026-10-19",
   "C3": "2026-11-11",
   "C4": "2026-10-23",
-  "C5": "2026-11-16",
+  "C5": "2026-11-30",
   "D1": "2026-11-08",
   "D2a": "2026-11-04",
   "D2b": "2026-11-04",
-  "E1": "2026-11-19",
-  "E2": "2026-11-06",
-  "E3": "2026-11-06",
-  "E4": "2026-11-19",
-  "E5": "2026-11-14",
-  "E6": "2026-11-19",
+  "E1": "2026-12-03",
+  "E2": "2026-12-03",
+  "E3": "2026-12-04",
+  "E4": "2026-12-04",
+  "E5": "2026-11-28",
+  "E6": "2026-11-30",
   "E7": "2026-11-18"
  },
  "stale_rows": [
-  "B3",
+  "A1",
+  "A3",
+  "A5",
+  "A8",
+  "B1",
+  "B5",
   "B6",
   "C2",
   "C4",
   "D1",
   "D2a",
-  "D2b",
-  "E2",
-  "E3"
+  "D2b"
  ],
  "stale_days_rule": 7,
  "composite_band": {
-  "low": 39,
-  "high": 61,
-  "central": 52,
+  "low": 34,
+  "high": 60,
+  "central": 47,
   "method": "each stale row moved one color step down (low) / up (high); fresh rows fixed"
  },
- "band_label": "39-61 (central 52)",
+ "band_label": "34-60 (central 47)",
  "method_frozen_until": "2027-02-14",
- "stale_count": 9,
+ "stale_count": 12,
  "band_robust": false,
- "band_zone_label": "RED zone, not robust",
- "shifts": [],
+ "band_zone_label": "AMBER zone, not robust",
+ "shifts": [
+  "B4 R→G"
+ ],
  "red_means": {
   "source": "Governance block §5, briefs/state/ai-capex-bubble-watch.md (Matt-approved 2026-11-14)",
   "headline": "RED is context, not a decision trigger.",
@@ -468,5 +474,5 @@
    "A band that straddles 50 (like today's) is reported as \"RED zone, not robust\" until the stale rows are refreshed."
   ]
  },
- "score_date": "2026-11-19"
+ "score_date": "2026-12-04"
 }
