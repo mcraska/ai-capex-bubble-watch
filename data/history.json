@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-11",
  "series": [
   {
    "points": 26.5,
@@ -771,6 +771,111 @@
    "band_low": 34,
    "band_high": 60,
    "stale_count": 12
+  },
+  {
+   "points": 28.5,
+   "weight": 61,
+   "counts": {
+    "G": 11,
+    "A": 11,
+    "R": 7
+   },
+   "bycat": {
+    "A": 28.6,
+    "B": 67.6,
+    "C": 18.2,
+    "D": 57.1,
+    "E": 58.3
+   },
+   "composite": 46.7,
+   "date": "2026-12-07",
+   "band_low": 32,
+   "band_high": 64,
+   "stale_count": 13
+  },
+  {
+   "points": 28.5,
+   "weight": 61,
+   "counts": {
+    "G": 11,
+    "A": 11,
+    "R": 7
+   },
+   "bycat": {
+    "A": 28.6,
+    "B": 67.6,
+    "C": 18.2,
+    "D": 57.1,
+    "E": 58.3
+   },
+   "composite": 46.7,
+   "date": "2026-12-08",
+   "band_low": 30,
+   "band_high": 70,
+   "stale_count": 16
+  },
+  {
+   "points": 28.5,
+   "weight": 61,
+   "counts": {
+    "G": 11,
+    "A": 11,
+    "R": 7
+   },
+   "bycat": {
+    "A": 28.6,
+    "B": 67.6,
+    "C": 18.2,
+    "D": 57.1,
+    "E": 58.3
+   },
+   "composite": 46.7,
+   "date": "2026-12-09",
+   "band_low": 30,
+   "band_high": 70,
+   "stale_count": 16
+  },
+  {
+   "points": 28.5,
+   "weight": 61,
+   "counts": {
+    "G": 11,
+    "A": 11,
+    "R": 7
+   },
+   "bycat": {
+    "A": 28.6,
+    "B": 67.6,
+    "C": 18.2,
+    "D": 57.1,
+    "E": 58.3
+   },
+   "composite": 46.7,
+   "date": "2026-12-10",
+   "band_low": 30,
+   "band_high": 70,
+   "stale_count": 16
+  },
+  {
+   "points": 28.5,
+   "weight": 61,
+   "counts": {
+    "G": 11,
+    "A": 11,
+    "R": 7
+   },
+   "bycat": {
+    "A": 28.6,
+    "B": 67.6,
+    "C": 18.2,
+    "D": 57.1,
+    "E": 58.3
+   },
+   "composite": 46.7,
+   "date": "2026-12-11",
+   "band_low": 30,
+   "band_high": 70,
+   "stale_count": 16
   }
  ]
 }
